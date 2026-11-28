@@ -3,40 +3,22 @@ name: CI
 on:
   push:
     branches:
-      - develop
       - master
+      - v3
   pull_request:
-    branches:
-      - master
-      - develop
-      - feature/*
 
 jobs:
-  flutter_test:
-    name: Run Flutter Analyze and Tests
+  test:
+    name: Lint, unit, and browser tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-java@v1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          java-version: "12.x"
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: stable
-      - run: flutter pub get
-      - run: flutter analyze
-      - run: flutter test --coverage
-      - run: flutter test --machine > test-results.json
-      - uses: dorny/test-reporter@v1
-        with:
-          name: test-results
-          path: test-results.json
-          reporter: flutter-json
-      - uses: VeryGoodOpenSource/very_good_coverage@v2
-        with:
-          min_coverage: 70
-      - uses: codecov/codecov-action@v3
-        with:
-          # token: ${{ secrets.CODECOV_TOKEN }} not required for public repos
-          file: ./coverage/lcov.info
-          name: Codecov
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e

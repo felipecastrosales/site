@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "homeTitle": "Felipe Sales",
+    "homeDescription": "Felipe Sales, fundador da Família Católica. Desenvolvedor na Sua Música e publica no Instagram e no YouTube.",
+    "experienceTitle": "Experiência",
+    "experienceDescription": "Trajetória de Felipe Sales: Família Católica, Sua Música, Solução Sistemas, Rocketseat, Udemy e projetos pessoais.",
+    "contentTitle": "Conteúdo",
+    "contentDescription": "Conteúdo técnico e não técnico de Felipe Sales no Instagram, no YouTube e no X.",
+    "contactTitle": "Contato",
+    "contactDescription": "Escreva para Felipe Sales.",
+    "notFoundTitle": "Página não encontrada"
+  },
+  "nav": {
+    "label": "Seções",
+    "home": "Início",
+    "experience": "Experiência",
+    "content": "Conteúdo",
+    "contact": "Contato"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "theme": {
+    "toDark": "Usar tema escuro",
+    "toLight": "Usar tema claro"
+  },
+  "skip": "Ir para o conteúdo",
+  "signature": "@felipecastrosales",
+  "home": {
+    "founder": "Fundador da Família Católica.",
+    "role": "Desenvolvedor na Sua Música.",
+    "publishes": "Também publico conteúdo técnico e não técnico no Instagram e no YouTube.",
+    "write": "Escrever para mim",
+    "photo": "Felipe Sales"
+  },
+  "experience": {
+    "intro": "Onde trabalhei.",
+    "items": [
+      {
+        "id": "familiacatolica",
+        "place": "Família Católica",
+        "role": "Fundador",
+        "when": "set. 2026 — hoje",
+        "line": "",
+        "current": true
+      },
+      {
+        "id": "suamusica",
+        "place": "Sua Música",
+        "role": "Desenvolvedor",
+        "when": "ago. 2022 — hoje",
+        "line": "App com mais de 10 milhões de usuários por mês.",
+        "current": true
+      },
+      {
+        "id": "solucao",
+        "place": "Solução Sistemas",
+        "role": "Desenvolvedor",
+        "when": "fev. 2022 — ago. 2022",
+        "line": "App de pedidos para restaurantes e supermercados.",
+        "current": false
+      },
+      {
+        "id": "rocketseat",
+        "place": "Rocketseat",
+        "role": "Developer Instructor",
+        "when": "jun. 2021 — ago. 2022",
+        "line": "Conteúdo e mentoria para alunos de programação.",
+        "current": false
+      },
+      {
+        "id": "udemy",
+        "place": "Udemy",
+        "role": "Auxiliar de ensino",
+        "when": "out. 2020 — ago. 2022",
+        "line": "Suporte a alunos em cursos de apps.",
+        "current": false
+      },
+      {
+        "id": "personal",
+        "place": "Projetos pessoais",
+        "role": "",
+        "when": "Desde 2020",
+        "line": "Código público no GitHub.",
+        "current": false
+      }
+    ]
+  },
+  "contentPage": {
+    "intro": "Publico no Instagram, no YouTube e no X, com assuntos diferentes.",
+    "technicalTitle": "Técnico",
+    "technicalBody": "Falo de programação e o que aparece no dia a dia de construir software.",
+    "otherTitle": "Fora do código",
+    "otherBody": "Também publico o que não é técnico, para quem chega por outro assunto.",
+    "spotlightCode": "Sobre código.",
+    "spotlightOther": "E sobre o que não é código."
+  },
+  "contact": {
+    "intro": "Se quiser falar comigo, escreva aqui.",
+    "name": "Nome",
+    "email": "E-mail",
+    "subject": "Assunto",
+    "message": "Mensagem",
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "success": "Mensagem enviada.",
+    "unauthorized": "O envio não foi autorizado. Tente de novo.",
+    "tooMany": "Muitas tentativas. Tente mais tarde.",
+    "error": "Não foi possível enviar. Tente de novo.",
+    "nameRequired": "Preencha o nome.",
+    "nameShort": "Use um nome maior.",
+    "nameLong": "Use um nome menor.",
+    "nameInvalid": "Use um nome com letras.",
+    "emailRequired": "Preencha o e-mail.",
+    "emailInvalid": "Use um e-mail válido.",
+    "subjectRequired": "Preencha o assunto.",
+    "subjectShort": "Use um assunto maior.",
+    "subjectLong": "Use um assunto menor.",
+    "subjectInvalid": "Use um assunto com letras.",
+    "messageRequired": "Preencha a mensagem.",
+    "messageShort": "Use uma mensagem maior.",
+    "messageLong": "Use uma mensagem menor.",
+    "messageInvalid": "Use uma mensagem com letras."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "body": "Esse endereço não existe.",
+    "back": "Ir para o início"
+  },
+  "profiles": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "x": "X"
+  },
+  "contentOption": {
+    "label": "Conteúdo",
+    "cartoes": "Cartões",
+    "destaque": "Destaque",
+    "linhas": "Linhas",
+    "atual": "Atual"
+  },
+  "experienceOption": {
+    "label": "Experiência",
+    "cargo": "Só o cargo",
+    "linha": "Com uma linha"
+  }
+}
