@@ -1,0 +1,34 @@
+// felipecastrosales.com on Cloudflare Workers, built by OpenNext
+// (`npm run deploy`). Secrets RECAPTCHA_SECRET_KEY and API_SEND_MAIL are set
+// with `wrangler secret put`; RECAPTCHA_PUBLIC_KEY is read from .env at build.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "felipecastrosales-site",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-18",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "felipecastrosales-site"
+    }
+  ],
+  "images": {
+    "binding": "IMAGES"
+  },
+  // The domain's DNS records are proxied by Cloudflare, so this route sends
+  // every request to the Worker. Removing it falls back to the old origin.
+  "routes": [
+    {
+      "pattern": "felipecastrosales.com/*",
+      "zone_name": "felipecastrosales.com"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

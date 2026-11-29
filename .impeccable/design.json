@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T21:16:00.000Z",
+  "title": "Design System: Felipe Sales",
+  "extensions": {
+    "colorMeta": {
+      "lacquer": {
+        "role": "primary",
+        "displayName": "Signal Lacquer",
+        "canonical": "oklch(67.0% 0.219 32.3)",
+        "tonalRamp": [
+          "oklch(15% 0.070 32.3)",
+          "oklch(26% 0.102 32.3)",
+          "oklch(38% 0.145 32.3)",
+          "oklch(50% 0.189 32.3)",
+          "oklch(62% 0.219 32.3)",
+          "oklch(74% 0.160 32.3)",
+          "oklch(86% 0.076 32.3)",
+          "oklch(95% 0.025 32.3)"
+        ]
+      },
+      "lacquer-ink": {
+        "role": "primary",
+        "displayName": "Lacquer Ink",
+        "canonical": "oklch(18.8% 0.022 39.2)",
+        "tonalRamp": [
+          "oklch(15% 0.012 39.2)",
+          "oklch(26% 0.022 39.2)",
+          "oklch(38% 0.022 39.2)",
+          "oklch(50% 0.022 39.2)",
+          "oklch(62% 0.022 39.2)",
+          "oklch(74% 0.022 39.2)",
+          "oklch(86% 0.016 39.2)",
+          "oklch(95% 0.009 39.2)"
+        ]
+      },
+      "lacquer-hover": {
+        "role": "primary",
+        "displayName": "Heated Lacquer",
+        "canonical": "oklch(70.5% 0.189 34.3)",
+        "tonalRamp": [
+          "oklch(15% 0.067 34.3)",
+          "oklch(26% 0.097 34.3)",
+          "oklch(38% 0.137 34.3)",
+          "oklch(50% 0.180 34.3)",
+          "oklch(62% 0.189 34.3)",
+          "oklch(74% 0.161 34.3)",
+          "oklch(86% 0.077 34.3)",
+          "oklch(95% 0.025 34.3)"
+        ]
+      },
+      "wall": {
+        "role": "neutral",
+        "displayName": "Saturated Wall",
+        "canonical": "oklch(45.4% 0.179 263.9)",
+        "tonalRamp": [
+          "oklch(15% 0.099 263.9)",
+          "oklch(26% 0.179 263.9)",
+          "oklch(38% 0.179 263.9)",
+          "oklch(50% 0.179 263.9)",
+          "oklch(62% 0.179 263.9)",
+          "oklch(74% 0.134 263.9)",
+          "oklch(86% 0.069 263.9)",
+          "oklch(95% 0.024 263.9)"
+        ]
+      },
+      "type": {
+        "role": "neutral",
+        "displayName": "Wall Type",
+        "canonical": "oklch(97.5% 0.006 255.5)",
+        "tonalRamp": [
+          "oklch(15% 0.006 255.5)",
+          "oklch(26% 0.006 255.5)",
+          "oklch(38% 0.006 255.5)",
+          "oklch(50% 0.006 255.5)",
+          "oklch(62% 0.006 255.5)",
+          "oklch(74% 0.006 255.5)",
+          "oklch(86% 0.006 255.5)",
+          "oklch(95% 0.006 255.5)"
+        ]
+      },
+      "quiet": {
+        "role": "neutral",
+        "displayName": "Quiet Blue",
+        "canonical": "oklch(91.3% 0.042 267.7)",
+        "tonalRamp": [
+          "oklch(15% 0.023 267.7)",
+          "oklch(26% 0.042 267.7)",
+          "oklch(38% 0.042 267.7)",
+          "oklch(50% 0.042 267.7)",
+          "oklch(62% 0.042 267.7)",
+          "oklch(74% 0.042 267.7)",
+          "oklch(86% 0.030 267.7)",
+          "oklch(95% 0.018 267.7)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule Blue",
+        "canonical": "oklch(74.6% 0.104 266.2)",
+        "tonalRamp": [
+          "oklch(15% 0.057 266.2)",
+          "oklch(26% 0.104 266.2)",
+          "oklch(38% 0.104 266.2)",
+          "oklch(50% 0.104 266.2)",
+          "oklch(62% 0.104 266.2)",
+          "oklch(74% 0.104 266.2)",
+          "oklch(86% 0.069 266.2)",
+          "oklch(95% 0.024 266.2)"
+        ]
+      },
+      "danger": {
+        "role": "neutral",
+        "displayName": "Danger Wash",
+        "canonical": "oklch(93.1% 0.038 44.9)",
+        "tonalRamp": [
+          "oklch(15% 0.021 44.9)",
+          "oklch(26% 0.038 44.9)",
+          "oklch(38% 0.038 44.9)",
+          "oklch(50% 0.038 44.9)",
+          "oklch(62% 0.038 44.9)",
+          "oklch(74% 0.038 44.9)",
+          "oklch(86% 0.027 44.9)",
+          "oklch(95% 0.016 44.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home name only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The home claim."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text at 1.125rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and the weight of text on the lacquer block."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The name in the header."
+      },
+      "field": {
+        "displayName": "Field",
+        "purpose": "Inputs, textareas, and error lines at 1rem."
+      }
+    },
+    "breakpoints": [
+      { "name": "sm", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Write column",
+      "kind": "custom",
+      "refersTo": "write-column",
+      "description": "Home-only full-height lacquer column; a full-width block from 640px down.",
+      "html": "<a class=\"ds-write-column\" href=\"#contact\">Escrever</a>",
+      "css": ".ds-write-column { display: flex; align-items: center; justify-content: center; writing-mode: vertical-rl; min-height: 12rem; background: var(--lacquer); color: var(--lacquer-ink); font-family: \"Familjen Grotesk\", sans-serif; font-size: clamp(1.7rem, 2.5vw, 2.35rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; text-decoration: none; } .ds-write-column:hover { background: var(--lacquer-hover); } .ds-write-column:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; } @media (max-width: 640px) { .ds-write-column { writing-mode: horizontal-tb; min-height: 5.75rem; } }"
+    },
+    {
+      "name": "Write block",
+      "kind": "button",
+      "refersTo": "write-block",
+      "description": "Primary link that is not the home column.",
+      "html": "<a class=\"ds-write-block\" href=\"#github\">Ver no GitHub</a>",
+      "css": ".ds-write-block { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.8rem 1.25rem; background: var(--lacquer); color: var(--lacquer-ink); font-family: \"Familjen Grotesk\", sans-serif; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.5; text-decoration: none; } .ds-write-block:hover { background: var(--lacquer-hover); } .ds-write-block:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Submit button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The form submit, the same lacquer block as a primary link.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Enviar</button>",
+      "css": ".ds-btn-primary { min-height: 3.25rem; min-width: 9rem; padding: 0.8rem 1.35rem; border: 0; border-radius: 0; background: var(--lacquer); color: var(--lacquer-ink); font-family: \"Familjen Grotesk\", sans-serif; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.03em; cursor: pointer; } .ds-btn-primary:hover { background: var(--lacquer-hover); } .ds-btn-primary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; } .ds-btn-primary:disabled { cursor: wait; opacity: 0.72; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Underlined field on the wall, with a lacquer caret.",
+      "html": "<label class=\"ds-field\"><span>Nome</span><input class=\"ds-input\" type=\"text\" placeholder=\"Nome\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.4rem; max-width: 36rem; font-family: \"Familjen Grotesk\", sans-serif; color: var(--ink); } .ds-field span { font-size: 1.125rem; font-weight: 700; } .ds-input { width: 100%; margin: 0; padding: 0.7rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink); caret-color: var(--lacquer); font-family: \"Familjen Grotesk\", sans-serif; font-size: 1rem; line-height: 1.45; } .ds-input::placeholder { color: var(--quiet); opacity: 1; } .ds-input:hover { border-bottom-color: var(--line); } .ds-input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky wordmark and wrapping section links on the wall.",
+      "html": "<div class=\"ds-header\"><a class=\"ds-brand\" href=\"#home\">Felipe Sales</a><nav class=\"ds-nav\" aria-label=\"Seções\"><a href=\"#home\" aria-current=\"page\">Início</a><a href=\"#experience\">Experiência</a><a href=\"#content\">Conteúdo</a><a href=\"#projects\">Projetos</a><a href=\"#contact\">Contato</a></nav></div>",
+      "css": ".ds-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem 1.15rem; background: var(--wall); font-family: \"Familjen Grotesk\", sans-serif; } .ds-brand { color: var(--ink); font-size: 1.05rem; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; } .ds-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem 1.15rem; font-size: 1.125rem; } .ds-nav a { color: var(--quiet); text-decoration: none; } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { color: var(--ink); text-decoration: underline; text-underline-offset: 0.18em; } .ds-brand:focus-visible, .ds-nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Job row",
+      "kind": "custom",
+      "refersTo": "job-row",
+      "description": "A ruled two-column row, not a card.",
+      "html": "<div class=\"ds-job\"><time>2022 — hoje</time><div><strong>Sua Música</strong><p>Desenvolvedor Flutter</p></div></div>",
+      "css": ".ds-job { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.35rem 1.5rem; padding-block: 1.35rem; border-top: 1px solid var(--line); background: var(--wall); color: var(--ink); font-family: \"Familjen Grotesk\", sans-serif; font-size: 1.125rem; line-height: 1.5; } .ds-job time { font-variant-numeric: tabular-nums; color: var(--quiet); } .ds-job p { margin: 0.2rem 0 0; color: var(--quiet); } .ds-job strong { font-weight: 700; } @media (max-width: 640px) { .ds-job { grid-template-columns: 1fr; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Blue Wall",
+    "overview": "The site is one saturated blue wall. The name, the claim, the lists, and the header all sit on that same paint. Lacquer is the only other material, and it is reserved for writing: a full-height column on the home page, and the same paint as a block for other primary links and the submit button. The world refuses the empty white page, the quiet paper page, and rauno.me. It stays bright and plain-spoken, fuller than a minimal sheet. Cards never tile the wall. Type is present when the page opens.\n\nFamiljen Grotesk is the only family, in weights 400, 600, and 700. Headlines are large and tightly tracked. Body copy is 1.125rem. Fields are 1rem so a phone input stays at least 16px. The header is sticky and painted with the same wall, so scrolling never opens a second ground. The page declares a dark color scheme.",
+    "keyCharacteristics": [
+      "One blue wall for the page, the sticky header, and the footer",
+      "Familjen Grotesk only, in weights 400, 600, and 700",
+      "A lacquer column for the home write action; a lacquer block for every other primary link and the submit button",
+      "Square corners, a 1px line, and no shadow",
+      "Text is on the wall when the page opens"
+    ],
+    "rules": [
+      {
+        "name": "The One Wall Rule",
+        "body": "The page, the sticky header, and the footer use Saturated Wall. A second background is a different site.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lacquer Is the Action Rule",
+        "body": "Lacquer paints the home write column, the write block, and the submit button. The same paint is the caret, the selection, and the scrollbar thumb. It does not color headings or body text. Hover replaces it with Heated Lacquer immediately, with no fade.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Familjen Grotesk is the only family. Weight 600 is the home claim. Weight 700 is headings, the wordmark, field labels, and text on lacquer. Weight 400 is body copy and fields.",
+        "section": "typography"
+      },
+      {
+        "name": "The Shell Rule",
+        "body": "Inner pages sit in a column no wider than 68rem, inset by 2.5rem, and by 2rem from 640px down. Reading lines stop at 36rem or 38rem. The home page is the spatial exception: copy on the left, the lacquer column full height on the right, and that column becomes a full-width block at least 5.75rem tall from 640px down.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Wall Rule",
+        "body": "Nothing lifts. There is no box-shadow. Hover changes lacquer color. Focus is a 3px outline in Wall Type, offset 3px, and offset -6px on the write column so the ring stays on the lacquer.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Cut Rule",
+        "body": "Radius is 0 on the write column, the write block, the submit button, and every field. Navigation states are an underline, offset 0.18em, not a pill.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do paint the header, the page, and the footer with Saturated Wall.",
+      "Do set body copy at 1.125rem and fields at 1rem.",
+      "Do keep the home write action as a full-height lacquer column, and as a full-width block from 640px down.",
+      "Do use the lacquer block, at least 3.25rem tall, for other primary links and the submit button.",
+      "Do mark focus with a 3px Wall Type outline, offset 3px, and offset -6px on the write column.",
+      "Do separate job rows with a 1px Rule Blue line."
+    ],
+    "donts": [
+      "Don't add a second background, a card, or a shadow.",
+      "Don't round corners.",
+      "Don't play an entrance animation. The text is on the wall when the page opens.",
+      "Don't use lacquer for headings, body text, or quiet lines.",
+      "Don't introduce a second type family."
+    ]
+  }
+}

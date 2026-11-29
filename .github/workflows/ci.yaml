@@ -3,40 +3,68 @@ name: CI
 on:
   push:
     branches:
-      - develop
       - master
+      - v3
   pull_request:
-    branches:
-      - master
-      - develop
-      - feature/*
+  # Lets a deploy be started by hand from the Actions tab (master only).
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  flutter_test:
-    name: Run Flutter Analyze and Tests
-    runs-on: ubuntu-latest
+  test:
+    name: Lint, unit, and browser tests
+    # Pinned: Playwright installs browser system packages per Ubuntu release.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-java@v1
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          java-version: "12.x"
-      - uses: subosito/flutter-action@v2
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e
+      - name: Upload the Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v5
         with:
-          channel: stable
-      - run: flutter pub get
-      - run: flutter analyze
-      - run: flutter test --coverage
-      - run: flutter test --machine > test-results.json
-      - uses: dorny/test-reporter@v1
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
+  deploy:
+    name: Deploy to Cloudflare
+    # Production is felipecastrosales.com (Worker felipecastrosales-site).
+    # Needs repository secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID and
+    # RECAPTCHA_PUBLIC_KEY (read at build time).
+    needs: test
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    environment:
+      name: production
+      url: https://felipecastrosales.com
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          name: test-results
-          path: test-results.json
-          reporter: flutter-json
-      - uses: VeryGoodOpenSource/very_good_coverage@v2
-        with:
-          min_coverage: 70
-      - uses: codecov/codecov-action@v3
-        with:
-          # token: ${{ secrets.CODECOV_TOKEN }} not required for public repos
-          file: ./coverage/lcov.info
-          name: Codecov
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RECAPTCHA_PUBLIC_KEY: ${{ secrets.RECAPTCHA_PUBLIC_KEY }}
