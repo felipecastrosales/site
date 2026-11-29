@@ -14,11 +14,12 @@ concurrency:
 jobs:
   test:
     name: Lint, unit, and browser tests
-    runs-on: ubuntu-latest
+    # Pinned: Playwright installs browser system packages per Ubuntu release.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
@@ -30,7 +31,7 @@ jobs:
       - run: npm run test:e2e
       - name: Upload the Playwright report
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: playwright-report
           path: |
