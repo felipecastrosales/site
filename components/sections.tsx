@@ -44,7 +44,7 @@ function initials(place: string) {
 }
 
 // Experience reads as where Felipe was and what he was there, not a CV:
-// the one-line variant is behind the "Experiência" review switch.
+// date, place, role and one short line.
 export async function ExperienceBody() {
   const t = await getTranslations("experience");
   const jobs = t.raw("items") as Job[];
@@ -118,116 +118,40 @@ function Arrow() {
   );
 }
 
-// Four layouts of the same content, compared on the live site through the
-// "Conteúdo" review switch (html[data-content]); CSS shows one at a time.
-export async function ContentBody({ level = 2 }: { level?: 2 | 3 }) {
+export async function ContentBody() {
   const t = await getTranslations("contentPage");
   const names = await getTranslations("profiles");
-  const Heading = level === 2 ? "h2" : "h3";
   const channels = profiles.filter(
     (profile) =>
       profile.id === "instagram" ||
       profile.id === "youtube" ||
       profile.id === "x",
   );
-  const topics = (
-    <div className="sections">
-      <article>
-        <Heading>{t("technicalTitle")}</Heading>
-        <p>{t("technicalBody")}</p>
-      </article>
-      <article>
-        <Heading>{t("otherTitle")}</Heading>
-        <p>{t("otherBody")}</p>
-      </article>
-    </div>
-  );
 
   return (
     <>
-      <div className="content-variant" data-variant="cartoes">
-        <p className="lede">{t("intro")}</p>
-        <ul className="channel-cards">
-          {channels.map((profile) => (
-            <li key={profile.id}>
-              <a href={profile.href} rel="noreferrer">
-                <span className="channel-icon">
-                  <ChannelIcon id={profile.id} />
-                </span>
-                <span className="channel-name">{names(profile.id)}</span>
-                <small>{profile.handle}</small>
-                <Arrow />
-              </a>
-            </li>
-          ))}
-        </ul>
-        <div className="topic-pair">
-          <p>
-            <strong>{t("technicalTitle")}</strong> {t("technicalBody")}
-          </p>
-          <p>
-            <strong>{t("otherTitle")}</strong> {t("otherBody")}
-          </p>
-        </div>
-      </div>
-
-      <div className="content-variant" data-variant="destaque">
-        <div className="spotlight">
-          <p className="spotlight-line">
-            <span>{t("spotlightCode")}</span>{" "}
-            <span>{t("spotlightOther")}</span>
-          </p>
-          <p className="spotlight-sub">{t("intro")}</p>
-          <ul className="channel-pills">
-            {channels.map((profile) => (
-              <li key={profile.id}>
-                <a href={profile.href} rel="noreferrer">
-                  <ChannelIcon id={profile.id} />
-                  {names(profile.id)}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-
-      <div className="content-variant" data-variant="linhas">
-        <ul className="topic-chips">
-          <li>{t("technicalTitle")}</li>
-          <li>{t("otherTitle")}</li>
-        </ul>
-        <p className="lede">{t("intro")}</p>
-        <ul className="channel-rows">
-          {channels.map((profile) => (
-            <li key={profile.id}>
-              <a href={profile.href} rel="noreferrer">
-                <span className="channel-icon">
-                  <ChannelIcon id={profile.id} />
-                </span>
-                <span className="channel-text">
-                  <span className="channel-name">{names(profile.id)}</span>
-                  <small>{profile.handle}</small>
-                </span>
-                <Arrow />
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="content-variant" data-variant="atual">
-        <p className="lede">{t("intro")}</p>
-        {topics}
-        <ul className="big-links">
-          {channels.map((profile) => (
-            <li key={profile.id}>
-              <a href={profile.href} rel="noreferrer">
-                <span>{names(profile.id)}</span>
-                <small>{profile.handle}</small>
-              </a>
-            </li>
-          ))}
-        </ul>
+      <p className="lede">{t("intro")}</p>
+      <ul className="channel-cards block">
+        {channels.map((profile) => (
+          <li key={profile.id}>
+            <a href={profile.href} rel="noreferrer">
+              <span className="channel-icon">
+                <ChannelIcon id={profile.id} />
+              </span>
+              <span className="channel-name">{names(profile.id)}</span>
+              <small>{profile.handle}</small>
+              <Arrow />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div className="topic-pair">
+        <p>
+          <strong>{t("technicalTitle")}</strong> {t("technicalBody")}
+        </p>
+        <p>
+          <strong>{t("otherTitle")}</strong> {t("otherBody")}
+        </p>
       </div>
     </>
   );

@@ -48,10 +48,23 @@ export function ThemeToggle({
 
   function toggle() {
     const next: Theme = currentTheme() === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
+    const device: Theme = window.matchMedia(query).matches ? "dark" : "light";
+    const root = document.documentElement;
+
+    // Back to the device's theme: forget the override so the site follows
+    // the device again from now on.
+    if (next === device) {
+      root.removeAttribute("data-theme");
+    } else {
+      root.setAttribute("data-theme", next);
+    }
 
     try {
-      localStorage.setItem(themeStorageKey, next);
+      if (next === device) {
+        localStorage.removeItem(themeStorageKey);
+      } else {
+        localStorage.setItem(themeStorageKey, next);
+      }
     } catch {
       // Storage blocked: the choice lasts for this page only.
     }

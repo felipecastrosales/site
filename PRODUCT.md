@@ -30,12 +30,12 @@ A home é uma página só, com rolagem: início, experiência, conteúdo e conta
 
 Fatos que o texto pode usar, sem inventar cargo, métrica ou case:
 
-- Família Católica: fundador, desde setembro de 2026.
+- Família Católica: fundador e desenvolvedor, desde setembro de 2026. É um app católico (iOS e Android) para a família viver a fé no dia a dia: o casal, os filhos e a casa (familiacatolica.app; projeto em ~/projects/meus/fc).
 - Sua Música, ago. 2022–hoje, desenvolvedor, tempo integral, remoto. O app tem mais de 10 milhões de usuários por mês (informado por ele em 27 nov 2026). Trabalho: performance e memória, plugins iOS/Android, refatoração de modelagem de dados e interface, testes e cobertura, arquitetura e interface, correção de erros, testes A/B.
 - Solução Sistemas, fev.–ago. 2022, desenvolvedor freelance, remoto: app para restaurantes e supermercados (autenticação, carrinho, pedidos).
 - Rocketseat, jun. 2021–ago. 2022, Developer Instructor · Community Experience (estágio até jan. 2022, depois efetivado), remoto.
 - Udemy, out. 2020–ago. 2022, auxiliar de ensino freelance, remoto; criou o cronograma de dois cursos com o instrutor Daniel Ciolfi.
-- Projetos pessoais desde 2020. O código público está no GitHub. Apps de curso não viram case.
+- Programador desde 2020 (na Experiência: "Sendo programador"). O código público está no GitHub. Apps de curso não viram case.
 - Links: GitHub, LinkedIn, Instagram, YouTube (`https://www.youtube.com/@felipecastrosales`). Assinatura `@felipecastrosales`.
 - Udemy só na experiência. Discord, Stack Overflow e Medium ficam de fora.
 - A frase "Deep Code. Way Code." e o título "Social Links" ficam de fora.

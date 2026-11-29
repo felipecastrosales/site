@@ -7,7 +7,6 @@ import { Geist } from "next/font/google";
 
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { ReviewSwitches } from "@/components/review-switches";
 import { routing } from "@/i18n/routing";
 import { isLocale, siteUrl } from "@/lib/site";
 import { themeScript } from "@/lib/theme";
@@ -46,9 +45,6 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       className={sans.variable}
-      data-theme="dark"
-      data-content="cartoes"
-      data-experience="cargo"
       suppressHydrationWarning
     >
       <head>
@@ -62,28 +58,6 @@ export default async function LocaleLayout({
           <SiteHeader locale={locale} />
           <main id="main">{children}</main>
           <SiteFooter locale={locale} />
-          <ReviewSwitches
-            groups={[
-              {
-                option: "experience",
-                label: t("experienceOption.label"),
-                names: {
-                  cargo: t("experienceOption.cargo"),
-                  linha: t("experienceOption.linha"),
-                },
-              },
-              {
-                option: "content",
-                label: t("contentOption.label"),
-                names: {
-                  cartoes: t("contentOption.cartoes"),
-                  destaque: t("contentOption.destaque"),
-                  linhas: t("contentOption.linhas"),
-                  atual: t("contentOption.atual"),
-                },
-              },
-            ]}
-          />
         </NextIntlClientProvider>
       </body>
     </html>

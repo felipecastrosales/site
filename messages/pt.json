@@ -3,7 +3,7 @@
     "homeTitle": "Felipe Sales",
     "homeDescription": "Felipe Sales, fundador da Família Católica. Desenvolvedor na Sua Música e publica no Instagram e no YouTube.",
     "experienceTitle": "Experiência",
-    "experienceDescription": "Trajetória de Felipe Sales: Família Católica, Sua Música, Solução Sistemas, Rocketseat, Udemy e projetos pessoais.",
+    "experienceDescription": "Trajetória de Felipe Sales: Família Católica, Sua Música, Solução Sistemas, Rocketseat e Udemy, e programando desde 2020.",
     "contentTitle": "Conteúdo",
     "contentDescription": "Conteúdo técnico e não técnico de Felipe Sales no Instagram, no YouTube e no X.",
     "contactTitle": "Contato",
@@ -39,9 +39,9 @@
       {
         "id": "familiacatolica",
         "place": "Família Católica",
-        "role": "Fundador",
+        "role": "Fundador e desenvolvedor",
         "when": "set. 2026 — hoje",
-        "line": "",
+        "line": "Criei um app católico para as famílias viverem a fé no dia a dia.",
         "current": true
       },
       {
@@ -49,7 +49,7 @@
         "place": "Sua Música",
         "role": "Desenvolvedor",
         "when": "ago. 2022 — hoje",
-        "line": "App com mais de 10 milhões de usuários por mês.",
+        "line": "Crio e mantenho funcionalidades de um app com mais de 10 milhões de usuários por mês.",
         "current": true
       },
       {
@@ -78,10 +78,10 @@
       },
       {
         "id": "personal",
-        "place": "Projetos pessoais",
+        "place": "Sendo programador",
         "role": "",
         "when": "Desde 2020",
-        "line": "Código público no GitHub.",
+        "line": "Construindo soluções.",
         "current": false
       }
     ]
@@ -91,9 +91,7 @@
     "technicalTitle": "Técnico",
     "technicalBody": "Falo de programação e o que aparece no dia a dia de construir software.",
     "otherTitle": "Fora do código",
-    "otherBody": "Também publico o que não é técnico, para quem chega por outro assunto.",
-    "spotlightCode": "Sobre código.",
-    "spotlightOther": "E sobre o que não é código."
+    "otherBody": "Também publico o que não é técnico, para quem chega por outro assunto."
   },
   "contact": {
     "intro": "Se quiser falar comigo, escreva aqui.",
@@ -133,17 +131,5 @@
     "instagram": "Instagram",
     "youtube": "YouTube",
     "x": "X"
-  },
-  "contentOption": {
-    "label": "Conteúdo",
-    "cartoes": "Cartões",
-    "destaque": "Destaque",
-    "linhas": "Linhas",
-    "atual": "Atual"
-  },
-  "experienceOption": {
-    "label": "Experiência",
-    "cargo": "Só o cargo",
-    "linha": "Com uma linha"
   }
 }

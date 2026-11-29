@@ -68,7 +68,7 @@ export default async function HomePage({
   const step = (i: number) => ({ "--i": i }) as CSSProperties;
   const sections = [
     { id: "experience", title: meta("experienceTitle"), body: <ExperienceBody /> },
-    { id: "content", title: meta("contentTitle"), body: <ContentBody level={3} /> },
+    { id: "content", title: meta("contentTitle"), body: <ContentBody /> },
     { id: "contact", title: meta("contactTitle"), body: <ContactBody /> },
   ];
 

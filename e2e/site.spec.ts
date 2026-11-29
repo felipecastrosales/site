@@ -175,34 +175,35 @@ test("shows the result of sending a message", async ({ page }) => {
   await expect(page.getByText("Não foi possível enviar. Tente de novo.")).toBeVisible();
 });
 
-test("switches the content layout and remembers it", async ({ page }) => {
+test("shows the content channels and one line per job", async ({ page }) => {
   await page.goto("/");
-  const html = page.locator("html");
+  await expect(page.locator("html")).not.toHaveAttribute("data-theme", /.+/);
   const content = page.locator("#content");
-  await expect(html).toHaveAttribute("data-theme", "dark");
-  await expect(html).toHaveAttribute("data-content", "cartoes");
-  await expect(content.getByRole("link", { name: /^X/ })).toHaveCount(1);
   await expect(content.getByRole("link", { name: /^X/ })).toHaveAttribute(
     "href",
     "https://x.com/lfelipecsales",
   );
-  for (const [name, value] of [
-    ["Destaque", "destaque"],
-    ["Linhas", "linhas"],
-    ["Atual", "atual"],
-    ["Cartões", "cartoes"],
-  ]) {
-    await page.getByRole("button", { name, exact: true }).click();
-    await expect(html).toHaveAttribute("data-content", value);
-    await expect(content.getByRole("link", { name: /YouTube/ })).toHaveCount(1);
-  }
-  await page.getByRole("button", { name: "Linhas", exact: true }).click();
-  await page.reload();
-  await expect(html).toHaveAttribute("data-content", "linhas");
+  await expect(content.getByRole("link", { name: /^YouTube/ })).toHaveCount(1);
+  const icon = await content.locator(".channel-icon").first().boundingBox();
+  expect(icon?.width).toBeLessThanOrEqual(56);
+  await expect(
+    page.getByText("Criei um app católico para as famílias viverem a fé no dia a dia."),
+  ).toBeVisible();
+});
 
-  await expect(html).toHaveAttribute("data-experience", "cargo");
-  const line = page.getByText("App com mais de 10 milhões de usuários por mês.");
-  await expect(line).toBeHidden();
-  await page.getByRole("button", { name: "Com uma linha" }).click();
-  await expect(line).toBeVisible();
+test("follows the device theme, light by default", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+  const body = page.locator("body");
+  await expect(body).toHaveCSS("background-color", "rgb(241, 244, 247)");
+  await page.emulateMedia({ colorScheme: "dark" });
+  await expect(body).toHaveCSS("background-color", "rgb(15, 23, 34)");
+
+  await page.getByRole("button", { name: /claro|light/i }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await expect(body).toHaveCSS("background-color", "rgb(241, 244, 247)");
+  await page.getByRole("button", { name: /escuro|dark/i }).click();
+  await expect(page.locator("html")).not.toHaveAttribute("data-theme", /.+/);
+  await page.emulateMedia({ colorScheme: "light" });
+  await expect(body).toHaveCSS("background-color", "rgb(241, 244, 247)");
 });

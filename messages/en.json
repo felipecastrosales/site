@@ -3,7 +3,7 @@
     "homeTitle": "Felipe Sales",
     "homeDescription": "Felipe Sales, founder of Família Católica. Developer at Sua Música and publishes on Instagram and YouTube.",
     "experienceTitle": "Experience",
-    "experienceDescription": "Felipe Sales' path: Família Católica, Sua Música, Solução Sistemas, Rocketseat, Udemy, and personal projects.",
+    "experienceDescription": "Felipe Sales' path: Família Católica, Sua Música, Solução Sistemas, Rocketseat and Udemy, and programming since 2020.",
     "contentTitle": "Content",
     "contentDescription": "Technical and non-technical work by Felipe Sales on Instagram, YouTube and X.",
     "contactTitle": "Contact",
@@ -39,9 +39,9 @@
       {
         "id": "familiacatolica",
         "place": "Família Católica",
-        "role": "Founder",
+        "role": "Founder and developer",
         "when": "Sep 2026 — today",
-        "line": "",
+        "line": "I created a Catholic app for families to live their faith day to day.",
         "current": true
       },
       {
@@ -49,7 +49,7 @@
         "place": "Sua Música",
         "role": "Developer",
         "when": "Aug 2022 — today",
-        "line": "An app with more than 10 million monthly users.",
+        "line": "I build and maintain features for an app with more than 10 million monthly users.",
         "current": true
       },
       {
@@ -78,10 +78,10 @@
       },
       {
         "id": "personal",
-        "place": "Personal projects",
+        "place": "Being a programmer",
         "role": "",
         "when": "Since 2020",
-        "line": "Public code on GitHub.",
+        "line": "Building solutions.",
         "current": false
       }
     ]
@@ -91,9 +91,7 @@
     "technicalTitle": "Technical",
     "technicalBody": "I talk about programming and the day-to-day of building software.",
     "otherTitle": "Beyond the code",
-    "otherBody": "I also publish work that is not technical, for people who arrive from somewhere else.",
-    "spotlightCode": "On code.",
-    "spotlightOther": "And on what isn't code."
+    "otherBody": "I also publish work that is not technical, for people who arrive from somewhere else."
   },
   "contact": {
     "intro": "If you want to talk, write here.",
@@ -133,17 +131,5 @@
     "instagram": "Instagram",
     "youtube": "YouTube",
     "x": "X"
-  },
-  "contentOption": {
-    "label": "Content",
-    "cartoes": "Cards",
-    "destaque": "Spotlight",
-    "linhas": "Rows",
-    "atual": "Current"
-  },
-  "experienceOption": {
-    "label": "Experience",
-    "cargo": "Role only",
-    "linha": "With one line"
   }
 }

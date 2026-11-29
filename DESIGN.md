@@ -13,7 +13,7 @@ Personal site of Felipe Sales. Founder of Família Católica. Developer at Sua M
 
 | Page | What it is | What it is not |
 |---|---|---|
-| Experiência | A dated list: Sua Música, Rocketseat, Udemy, personal projects | Cards, logos, skill tags, metrics |
+| Experiência | A dated list: Sua Música, Rocketseat, Udemy, "Sendo programador" | Cards, logos, skill tags, metrics |
 | Conteúdo | Short copy on what he publishes, plus links to Instagram and YouTube | A feed, a blog, an embedded player |
 | Projetos | One paragraph and a link to GitHub | A case grid |
 | Contato | The form | A sales block |
@@ -47,18 +47,18 @@ The name is the mark; no logo on the page. No Família Católica colours on this
 
 Dark is the default for both; light is one click away. Contrast is against that set's `--paper` (text on `--on-accent` against `--accent`; `--ink` on `--selection`). All pass AA.
 
-| Token | Azul dark | Azul light | Ocre dark | Ocre light | Use |
-|---|---|---|---|---|---|
-| `--paper` | `#0F1722` | `#F1F4F7` | `#1A1918` | `#F4F3F0` | Page ground |
-| `--ink` | `#EEF2F6` 16.0 | `#111821` 16.2 | `#F2EFE9` 15.3 | `#181715` 16.1 | Text, headings |
-| `--quiet` | `#9EABBA` 7.7 | `#55606C` 5.8 | `#A8A299` 6.9 | `#5D5A55` 6.2 | Supporting lines, dates |
-| `--rule` | `#1F2A37` | `#D9E0E7` | `#2F2D2A` | `#E0DDD6` | 1px dividers (decorative) |
-| `--field` | `#5F6E80` 3.5 | `#7F8994` 3.2 | `#706B63` 3.3 | `#87837B` 3.4 | Input borders, switch outline |
-| `--accent` | `#8EC5F0` 9.8 | `#1F5B8C` 6.5 | `#E3AC4F` 8.6 | `#8A5A0F` 5.3 | Second sentence, button, photo block, links, current section, focus |
-| `--accent-hover` | `#B3D8F5` | `#164369` | `#EFC47A` | `#6B4508` | Hover |
-| `--on-accent` | `#0F1722` | `#F1F4F7` | `#1A1918` | `#F4F3F0` | Text on the accent |
-| `--error` | `#F0A090` 8.7 | `#9E3B2C` 6.1 | `#EE9F8C` 8.3 | `#9E3B2C` 6.1 | Field errors |
-| `--selection` | `#23405A` | `#CFE0EF` | `#4A3A1C` | `#EFDCB6` | `::selection` ground |
+| Token | Azul dark | Azul light | Use |
+|---|---|---|---|
+| `--paper` | `#0F1722` | `#F1F4F7` | Page ground |
+| `--ink` | `#EEF2F6` 16.0 | `#111821` 16.2 | Text, headings |
+| `--quiet` | `#9EABBA` 7.7 | `#55606C` 5.8 | Supporting lines, dates |
+| `--rule` | `#1F2A37` | `#D9E0E7` | 1px dividers (decorative) |
+| `--field` | `#5F6E80` 3.5 | `#7F8994` 3.2 | Input borders, switch outline |
+| `--accent` | `#8EC5F0` 9.8 | `#1F5B8C` 6.5 | Second sentence, button, photo block, links, current section, focus |
+| `--accent-hover` | `#B3D8F5` | `#164369` | Hover |
+| `--on-accent` | `#0F1722` | `#F1F4F7` | Text on the accent |
+| `--error` | `#F0A090` 8.7 | `#9E3B2C` 6.1 | Field errors |
+| `--selection` | `#23405A` | `#CFE0EF` | `::selection` ground |
 
 No gradients, no shadows, no tinted panels.
 
@@ -93,19 +93,19 @@ Felipe chose version 1 (27 Nov) and asked for his real photo, a bit more colour,
 - **Photo:** in colour, 4:5, 20px corners, on a block of `--accent` that shows 14px past its lower-right corner. That block is the one loud use of colour. After the copy on the phone.
 - **Button:** "Escrever para mim" goes to `#contact`; pill, `--accent` fill, `--on-accent` text.
 - **Chapters:** the title sits in a sticky 16rem left column on wide screens and above the body on the phone, with a 1px rule on top.
-- **Colour options under review:** a temporary **"Cor do site: Azul | Ocre"** switch fixed bottom-right (`components/tone-switch.tsx`, `html[data-tone]`, remembered in `localStorage`). Both open dark; the theme control switches to light.
+- **Colour:** azul (chosen 28 Nov). The theme follows the device (`prefers-color-scheme`), light when the device says nothing (Felipe, 29 Nov).
+- **Browser icon:** Felipe's portrait, round (`app/icon.png`, 192px) and square for iOS (`app/apple-icon.png`, 180px), cut from `public/felipe.jpg`.
 
 Removed in review as template tells: the monospace eyebrow, the "felipe.jpg" caption, the "→" on buttons, the pill tag, the blurred chip and the card strip. Version 2 (name-led, light) is gone.
 
 **Finish pass (27 Nov, "embelezar"):**
 - **Headings:** Geist everywhere. Felipe chose sans serif on 27 Nov; the Newsreader option and its switch were removed.
 - **Header:** a 32px round portrait with a 2px `--accent` ring before the name.
-- **Experiência:** a timeline (a real sequence, newest first). Each entry hangs from a 1px rail by a 44px logo tile (12px corners); without a logo file it shows the place's initials; "Projetos pessoais" uses the portrait. Current roles (Família Católica, Sua Música) get an `--accent` border, ring and date. Each entry is what he was there, not a CV (Felipe, 28 Nov): date, place, role. A **"Experiência: Só o cargo | Com uma linha"** switch adds one short objective line per entry; contract type, location and bullet lists were removed (the full history stays in PRODUCT.md and LinkedIn). Logos (sent by Felipe, 160px PNG) live in `public/logos/<id>.png` with ids `familiacatolica`, `suamusica`, `solucao`, `rocketseat`, `udemy`; Sua Música is cropped to fill its tile, Udemy sits on white. Felipe chose logos over dots (27 Nov).
-- **Colour:** azul, chosen 28 Nov; the other tones (ocre, verde, petróleo, roxo, rosa) were removed.
-- **Conteúdo** (Instagram, YouTube, X @lfelipecsales), under review in four layouts — Cartões: a card per channel with an `--accent` icon disc; Destaque: a tinted panel with a two-part line and icon pills; Linhas: topic chips and icon rows; Atual (the old one): destinations as big links, the name large and where it goes in `--quiet` beneath, between 1px rules; hover turns both `--accent`.
+- **Experiência:** a timeline (a real sequence, newest first). Each entry hangs from a 1px rail by a 44px logo tile (12px corners); without a logo file it shows the place's initials; "Sendo programador" (since 2020) uses the portrait. Current roles (Família Católica, Sua Música) get an `--accent` border, ring and date. Each entry is what he was there, not a CV (Felipe, 28 Nov): date, place, role and one short line in the first person (chosen 29 Nov); contract type, location and bullet lists were removed (the full history stays in PRODUCT.md and LinkedIn). Logos (sent by Felipe, 160px PNG) live in `public/logos/<id>.png` with ids `familiacatolica`, `suamusica`, `solucao`, `rocketseat`, `udemy`; Sua Música is cropped to fill its tile, Udemy sits on white. Felipe chose logos over dots (27 Nov).
+- **Conteúdo** (Instagram, YouTube, X @lfelipecsales): cards (chosen 29 Nov). One card per channel with an `--accent` icon disc, the name, the handle and an arrow; three across from 640px, short rows on the phone. Hover rings the card in `--accent` and nudges the arrow. Below, Técnico and Fora do código in two columns.
 - **Motion:** the page's one orchestrated moment is the accent block sliding out from behind the photo (700ms, 350ms delay) after the statement rises. None with reduced motion.
 
-Both review switches live in `components/review-switches.tsx`; their options and defaults are in `lib/theme.ts` (`reviewOptions`). When Felipe decides one: remove its group and the losing CSS; when both are decided, remove the component and the footer's extra bottom padding.
+No review switches remain (all decided 29 Nov). For a new open choice, ship both options behind a switch again, per Felipe's rule.
 
 ## Layout
 
@@ -122,7 +122,7 @@ Both review switches live in `components/review-switches.tsx`; their options and
 - **Nav link:** `--ink`, no underline. The current page gets `aria-current="page"` and a 1px underline. Hover shows the underline.
 - **Body link:** `--accent`, always underlined (1px, offset 0.18em). Hover changes it to `--accent-hover`.
 - **Language switch:** a globe button with the current code (`PT`) opens a small list of the full names, linking to the same path; the current one is `--accent` with a dot and `aria-current`. A disclosure (not an ARIA menu): Escape, an outside click or tabbing away closes it. No flags. (Felipe asked for the globe dropdown, 27 Nov.)
-- **Theme control:** one button that switches light and dark. It follows `prefers-color-scheme` until the person clicks; after that the choice is stored and an inline script in `<head>` applies it before paint, so there is no flash. The icon (sun/moon) has a 44px hit area, a `--field` outline on hover only, and an `aria-label` that says what the click will do.
+- **Theme control:** one button that switches light and dark. Choosing the device's own theme clears the override, so the site follows the device again; choosing the other one is stored and an inline script in `<head>` applies it before paint, so there is no flash.
 - **Focus:** a 2px `--accent` outline at 3px offset on every interactive element (`:focus-visible`). Never removed.
 - **Experience row:** the date (`--quiet`, small, tabular) and then the place (`--ink`, 600) with the role (`--quiet`) under it. From 640px the date sits in a fixed 8rem left column. Rows are separated by a 1px `--rule`, with no boxes.
 - **Field:** a label above (body size, `--ink`), the input with a 1px `--field` border, a `--paper` ground and 6px radius, at least 48px tall, with 0.75rem / 1rem padding. On focus the border becomes `--accent` and the focus ring shows. In error the border becomes `--error`, with the message under the field in `--error` (small size) linked by `aria-describedby`. The textarea is at least 8 rows. The character limit shows as `--quiet` small text and turns `--error` when over.
@@ -174,6 +174,7 @@ With `prefers-reduced-motion: reduce` there is no translate and no stagger, the 
 - 2026-11-27: Brian Lovin is out of the reference set.
 - 2026-11-27: The tokens, type scale, layout, components and motion above were written as specifics (assumed).
 - 2026-11-27: Flutter comes off the site. He is presented as a developer, not a Flutter developer, in copy, meta descriptions and the experience list.
+- 2026-11-29: Final choices: azul, sans-serif headings, logos, Experiência with one short line, Conteúdo as cards. All review switches removed.
 - 2026-11-27: Experience rebuilt from Felipe's LinkedIn: Família Católica added on top, Solução Sistemas added, Rocketseat and Udemy dates and duties corrected, details behind disclosures. Flutter stays out of titles and copy per his earlier request (Dart kept where it names the work). Logos: placeholders with initials until he sends files; a switch compares logos against plain dots.
 - 2026-11-27: Asked to make it more beautiful: added a serif heading option (switch), the header portrait, the experience timeline, big links for channels and GitHub, and one motion moment (the colour block sliding out from behind the photo).
 - 2026-11-27: Felipe chose version 1 and asked for his real (colour) photo, more colour and scrolling. The home became one page with sticky section navigation; the photo is in colour on an accent block; the second sentence and the button take the accent. Two colour options (azul, ocre) ship behind a switch, per his rule that open choices get a switch. Version 2 was removed.
@@ -182,14 +183,12 @@ With `prefers-reduced-motion: reduce` there is no translate and no stagger, the 
 
 ## Open questions
 
-1. **Experiência:** only the role (default) or the role plus one short line? Both are live behind the switch.
-2. **Conteúdo layout:** Cartões (default), Destaque, Linhas or Atual? All four are live behind the "Conteúdo" switch (28 Nov: Felipe didn't like the old list).
-3. **Flutter in the experience details:** his LinkedIn titles say "Desenvolvedor Flutter", and the Sua Música entry could link the official Flutter showcase. Both are out per "tire Flutter do meu site". Keep it that way here too?
-4. **Keep the standalone pages** (`/experience` …) for direct links, or redirect them to `/#section`?
-5. **Approve Geist and the type scale?** (assumed)
-6. **"Programo e uso IA com critério":** it is off the site for now. Bring it back as a supporting line (home or Experiência), or leave it out?
-7. **Text network links instead of icons** (assumed): OK?
-8. **Conteúdo:** short copy plus links (assumed), or links only?
+1. **Flutter in the experience details:** his LinkedIn titles say "Desenvolvedor Flutter", and the Sua Música entry could link the official Flutter showcase. Both are out per "tire Flutter do meu site". Keep it that way here too?
+2. **Keep the standalone pages** (`/experience` …) for direct links, or redirect them to `/#section`?
+3. **Approve Geist and the type scale?** (assumed)
+4. **"Programo e uso IA com critério":** it is off the site for now. Bring it back as a supporting line (home or Experiência), or leave it out?
+5. **Text network links instead of icons** (assumed): OK?
+6. **Conteúdo:** short copy plus links (assumed), or links only?
 
 The portrait arrived on 27 Nov (`public/felipe.jpg`, square, grey backdrop) and may be cropped.
 
