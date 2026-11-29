@@ -1,6 +1,3 @@
-import { existsSync } from "node:fs";
-import path from "node:path";
-
 import type { CSSProperties } from "react";
 
 import Image from "next/image";
@@ -22,9 +19,7 @@ const profileName: Record<(typeof profiles)[number]["id"], string> = {
   x: "X",
 };
 
-// The portrait lives at public/felipe.jpg; without it the home is one column.
 const portrait = "/felipe.jpg";
-const hasPortrait = existsSync(path.join(process.cwd(), "public", portrait));
 
 export async function generateMetadata({
   params,
@@ -99,19 +94,17 @@ export default async function HomePage({
             </ul>
           </div>
         </div>
-        {hasPortrait ? (
-          <figure className="portrait">
-            <Image
-              src={portrait}
-              alt={t("photo")}
-              width={1311}
-              height={1311}
-              sizes="(min-width: 960px) 28rem, 100vw"
-              loading="eager"
-              fetchPriority="high"
-            />
-          </figure>
-        ) : null}
+        <figure className="portrait">
+          <Image
+            src={portrait}
+            alt={t("photo")}
+            width={1311}
+            height={1311}
+            sizes="(min-width: 960px) 28rem, 100vw"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </figure>
       </section>
       {sections.map((section) => (
         <section

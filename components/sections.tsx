@@ -1,6 +1,3 @@
-import { existsSync } from "node:fs";
-import path from "node:path";
-
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
@@ -18,20 +15,20 @@ type Job = {
   current: boolean;
 };
 
-// A company logo is used when public/logos/<id>.(svg|png|webp|jpg) exists;
-// otherwise the entry shows the place's initials. "personal" uses the portrait.
-const logoTypes = ["svg", "png", "webp", "jpg"];
+// Logos live in public/logos (sent by Felipe). A place without one shows
+// its initials; "personal" uses the portrait. A static map, because the
+// site runs on Cloudflare Workers, where there is no file system to check.
+const logos: Record<string, string> = {
+  familiacatolica: "/logos/familiacatolica.png",
+  suamusica: "/logos/suamusica.png",
+  solucao: "/logos/solucao.png",
+  rocketseat: "/logos/rocketseat.png",
+  udemy: "/logos/udemy.png",
+  personal: "/felipe.jpg",
+};
 
 function logoFor(id: string) {
-  if (id === "personal") {
-    return "/felipe.jpg";
-  }
-
-  const type = logoTypes.find((ext) =>
-    existsSync(path.join(process.cwd(), "public", "logos", `${id}.${ext}`)),
-  );
-
-  return type ? `/logos/${id}.${type}` : null;
+  return logos[id] ?? null;
 }
 
 function initials(place: string) {

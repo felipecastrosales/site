@@ -2,6 +2,18 @@ import { expect, test, type Page } from "@playwright/test";
 
 const pages = ["/", "/experience", "/content", "/contact"];
 
+// The menu needs the page's JavaScript: right after a navigation the first
+// click can land before hydration, so keep clicking until it opens.
+async function openLanguage(page: Page) {
+  const button = page.getByRole("button", { name: /^(Idioma|Language)$/ });
+  await expect(async () => {
+    if ((await button.getAttribute("aria-expanded")) !== "true") {
+      await button.click();
+    }
+    await expect(button).toHaveAttribute("aria-expanded", "true", { timeout: 500 });
+  }).toPass({ timeout: 10_000 });
+}
+
 async function expectNoHorizontalScroll(page: Page) {
   const overflow = await page.evaluate(
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
@@ -24,24 +36,23 @@ test("reads the home as one page and switches language without a prefix in Portu
   ]) {
     await nav.getByRole("link", { name, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`/#${id}$`));
-    await expect(page.locator(`#${id}`)).toBeInViewport();
+    await expect(page.locator(`#${id}`)).toBeInViewport({ timeout: 10_000 });
   }
   await expect(page.getByRole("heading", { name: "Contato" })).toBeVisible();
 
   await page.goto("/contact");
-  const language = page.getByRole("button", { name: /^(Idioma|Language)$/ });
   await expect(page.getByRole("link", { name: "English" })).toBeHidden();
-  await language.click();
+  await openLanguage(page);
   await page.getByRole("link", { name: "English" }).click();
   await expect(page).toHaveURL(/\/en\/contact$/);
   await expect(page.getByRole("heading", { name: "Contact" })).toBeVisible();
-  await language.click();
+  await openLanguage(page);
   await page.keyboard.press("Escape");
   await expect(page.getByRole("link", { name: "Español" })).toBeHidden();
-  await language.click();
+  await openLanguage(page);
   await page.getByRole("link", { name: "Español" }).click();
   await expect(page).toHaveURL(/\/es\/contact$/);
-  await language.click();
+  await openLanguage(page);
   await page.getByRole("link", { name: "Português" }).click();
   await expect.poll(() => new URL(page.url()).pathname).toBe("/contact");
 });

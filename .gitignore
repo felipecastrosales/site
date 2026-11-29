@@ -10,3 +10,8 @@ playwright-report/
 blob-report/
 *.tsbuildinfo
 next-env.d.ts
+
+# Cloudflare
+.open-next/
+.wrangler/
+.dev.vars*
