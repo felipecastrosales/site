@@ -17,12 +17,16 @@ As variáveis do `.env` são as mesmas de antes: `RECAPTCHA_PUBLIC_KEY`, `RECAPT
 ## Testes
 
 ```bash
+npm run lint
+npm run typecheck
 npm test
 npx playwright install chromium webkit
 npm run test:e2e
 ```
 
 `npm test` cobre a validação, a rota de contato e o sitemap. O ponta a ponta sobe o site já compilado e percorre as páginas no Chromium e no WebKit, em desktop e a 390px.
+
+O CI (`.github/workflows/ci.yaml`) roda esses mesmos passos em cada push na `master` e na `v3` e em cada pull request. Se o ponta a ponta falhar, o relatório do Playwright fica nos artefatos da execução.
 
 ## O que fica de fora
 
