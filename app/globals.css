@@ -542,7 +542,6 @@ a:hover {
   margin: 0 0.875rem 0.875rem 0;
   aspect-ratio: 4 / 5;
   max-height: 34rem;
-  animation: fade 500ms var(--ease) both;
 }
 
 .portrait::before {
@@ -1009,11 +1008,6 @@ button[type="submit"]:disabled {
   }
 }
 
-@keyframes fade {
-  from {
-    opacity: 0;
-  }
-}
 
 .rise {
   animation: rise 400ms var(--ease) both;

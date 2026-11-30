@@ -1,0 +1,24 @@
+{
+  "/felipe.jpg": {
+    "128": "/img/felipe-128.243e630f39.webp",
+    "384": "/img/felipe-384.b852992530.webp",
+    "640": "/img/felipe-640.a41bfefbc6.webp",
+    "828": "/img/felipe-828.04313178d3.webp",
+    "1080": "/img/felipe-1080.6ae2fdf482.webp"
+  },
+  "/logos/familiacatolica.png": {
+    "160": "/img/familiacatolica-160.90042276a4.webp"
+  },
+  "/logos/suamusica.png": {
+    "160": "/img/suamusica-160.aa397f2d35.webp"
+  },
+  "/logos/solucao.png": {
+    "160": "/img/solucao-160.de6b700b28.webp"
+  },
+  "/logos/rocketseat.png": {
+    "160": "/img/rocketseat-160.ced2c4f533.webp"
+  },
+  "/logos/udemy.png": {
+    "160": "/img/udemy-160.8e571adbd3.webp"
+  }
+}

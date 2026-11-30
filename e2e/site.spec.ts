@@ -5,7 +5,7 @@ const pages = ["/", "/experience", "/content", "/contact"];
 // The menu needs the page's JavaScript: right after a navigation the first
 // click can land before hydration, so keep clicking until it opens.
 async function openLanguage(page: Page) {
-  const button = page.getByRole("button", { name: /^(Idioma|Language)$/ });
+  const button = page.getByRole("button", { name: /^(Idioma|Language), / });
   await expect(async () => {
     if ((await button.getAttribute("aria-expanded")) !== "true") {
       await button.click();

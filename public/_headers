@@ -1,0 +1,9 @@
+# Cloudflare static assets. Files in /img carry a content hash in the name.
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+/logos/*
+  Cache-Control: public, max-age=604800
+/og/*
+  Cache-Control: public, max-age=604800
+/felipe.jpg
+  Cache-Control: public, max-age=604800

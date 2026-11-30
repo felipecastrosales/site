@@ -108,8 +108,8 @@ export default async function HomePage({
             alt={t("photo")}
             width={1311}
             height={1311}
-            sizes="(min-width: 960px) 28rem, 100vw"
-            loading="eager"
+            sizes="(min-width: 960px) 28rem, calc(100vw - 3rem)"
+            preload
             fetchPriority="high"
           />
         </figure>

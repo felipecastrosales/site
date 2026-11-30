@@ -75,7 +75,7 @@ export function LanguageSwitch({
         ref={button}
         type="button"
         className="icon-button lang-button"
-        aria-label={label}
+        aria-label={`${label}, ${locale.toUpperCase()}`}
         aria-expanded={open}
         aria-controls={listId}
         onClick={() => setOpen((value) => !value)}
