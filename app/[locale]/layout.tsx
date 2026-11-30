@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Geist } from "next/font/google";
 
@@ -16,10 +15,14 @@ import { themeScript } from "@/lib/theme";
 import "../globals.css";
 
 const sans = Geist({
-  subsets: ["latin", "latin-ext"],
+  // Portuguese and Spanish fit in "latin"; one font file to download.
+  subsets: ["latin"],
   weight: ["400", "600"],
   variable: "--font-sans",
   display: "swap",
+  // Not preloaded: the portrait (the largest paint) gets the bandwidth
+  // first; text shows in the size-matched fallback until Geist arrives.
+  preload: false,
 });
 
 export function generateStaticParams() {
@@ -41,7 +44,6 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const t = await getTranslations();
-  const messages = await getMessages();
   const meta = await getTranslations("meta");
 
   return (
@@ -60,14 +62,14 @@ export default async function LocaleLayout({
             description: meta("homeDescription"),
           })}
         />
-        <NextIntlClientProvider messages={messages}>
-          <a className="skip" href="#main">
-            {t("skip")}
-          </a>
-          <SiteHeader locale={locale} />
-          <main id="main">{children}</main>
-          <SiteFooter locale={locale} />
-        </NextIntlClientProvider>
+        {/* No NextIntlClientProvider: client components get their text and
+            locale as props, so next-intl's client code never ships. */}
+        <a className="skip" href="#main">
+          {t("skip")}
+        </a>
+        <SiteHeader locale={locale} />
+        <main id="main">{children}</main>
+        <SiteFooter locale={locale} />
       </body>
     </html>
   );

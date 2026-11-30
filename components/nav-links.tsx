@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-import { usePathname } from "@/i18n/navigation";
+import { useBarePathname } from "@/lib/use-bare-pathname";
 
 type Item = {
   id: string | null;
@@ -19,7 +19,7 @@ export function NavLinks({
   label: string;
   items: Item[];
 }) {
-  const onHome = usePathname() === "/";
+  const onHome = useBarePathname() === "/";
   const [active, setActive] = useState<string | null>(null);
   const ids = items.map((item) => item.id ?? "").join(" ");
 

@@ -1,7 +1,7 @@
 import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 
-import { Link } from "@/i18n/navigation";
-import { isLocale } from "@/lib/site";
+import { routing } from "@/i18n/routing";
+import { isLocale, localizedPath } from "@/lib/site";
 
 export default async function NotFound() {
   const locale = await getLocale();
@@ -17,9 +17,12 @@ export default async function NotFound() {
       <h1>{t("title")}</h1>
       <p className="lede">{t("body")}</p>
       <p>
-        <Link className="action" href="/">
+        <a
+          className="action"
+          href={localizedPath(isLocale(locale) ? locale : routing.defaultLocale, "/")}
+        >
           {t("back")}
-        </Link>
+        </a>
       </p>
     </div>
   );

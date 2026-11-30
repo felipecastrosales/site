@@ -2,21 +2,15 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 
-import { usePathname } from "@/i18n/navigation";
-import { routing, type Locale, type Pathname } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { localizedPath } from "@/lib/site";
+import { useBarePathname } from "@/lib/use-bare-pathname";
 
 const labels: Record<Locale, string> = {
   pt: "Português",
   en: "English",
   es: "Español",
 };
-
-function barePathname(pathname: string): Pathname {
-  const stripped = pathname.replace(/^\/(pt|en|es)(?=\/|$)/, "") || "/";
-
-  return (stripped === "" ? "/" : stripped) as Pathname;
-}
 
 // A globe button that opens the list of languages (a disclosure, not an ARIA
 // menu: the items are ordinary links). Escape, a click outside or tabbing
@@ -28,7 +22,7 @@ export function LanguageSwitch({
   locale: Locale;
   label: string;
 }) {
-  const pathname = barePathname(usePathname());
+  const pathname = useBarePathname();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
