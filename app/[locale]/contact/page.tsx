@@ -1,7 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { ContactBody } from "@/components/sections";
+import { JsonLd } from "@/components/json-ld";
 import { pageMetadata } from "@/lib/metadata";
+import { pageGraph } from "@/lib/structured-data";
 import { isLocale } from "@/lib/site";
 
 export async function generateMetadata({
@@ -20,8 +22,10 @@ export async function generateMetadata({
   return pageMetadata(
     locale,
     "/contact",
-    t("contactTitle"),
+    t("contactSeoTitle"),
     t("contactDescription"),
+    false,
+    t("ogAlt"),
   );
 }
 
@@ -38,9 +42,17 @@ export default async function ContactPage({
 
   setRequestLocale(locale);
   const meta = await getTranslations("meta");
+  const nav = await getTranslations("nav");
 
   return (
     <div className="shell page">
+      <JsonLd
+        data={pageGraph(locale, "/contact", {
+          name: meta("contactSeoTitle"),
+          description: meta("contactDescription"),
+          home: nav("home"),
+        })}
+      />
       <h1>{meta("contactTitle")}</h1>
       <ContactBody />
     </div>

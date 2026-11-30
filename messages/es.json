@@ -1,14 +1,19 @@
 {
   "meta": {
-    "homeTitle": "Felipe Sales",
-    "homeDescription": "Felipe Sales, fundador de Família Católica. Desarrollador en Sua Música y publica en Instagram y YouTube.",
+    "homeTitle": "Felipe Sales · Desarrollador de apps y sitios web",
+    "homeDescription": "Desarrollador de aplicaciones iOS y Android, sitios web y apps de escritorio. Fundador de Família Católica y desarrollador en Sua Música, una app con más de 10 millones de usuarios al mes.",
     "experienceTitle": "Experiencia",
-    "experienceDescription": "Trayectoria de Felipe Sales: Família Católica, Sua Música, Solução Sistemas, Rocketseat y Udemy, y programando desde 2020.",
+    "experienceDescription": "Programando desde 2020: fundador de Família Católica, desarrollador en Sua Música y Solução Sistemas, instructor en Rocketseat y asistente de enseñanza en Udemy.",
     "contentTitle": "Contenido",
-    "contentDescription": "Contenido técnico y no técnico de Felipe Sales en Instagram, YouTube y X.",
+    "contentDescription": "Felipe Sales publica sobre programación, desarrollo de apps y sitios web y el día a día de construir software en Instagram, YouTube y X.",
     "contactTitle": "Contacto",
-    "contactDescription": "Escribe a Felipe Sales.",
-    "notFoundTitle": "Página no encontrada"
+    "contactDescription": "¿Quieres crear una app, un sitio web o una app de escritorio, contratar a un desarrollador o proponer una alianza? Escribe a Felipe Sales.",
+    "notFoundTitle": "Página no encontrada",
+    "experienceSeoTitle": "Experiencia en desarrollo de apps y sitios web",
+    "contentSeoTitle": "Contenido sobre programación, apps y web",
+    "contactSeoTitle": "Contacto para proyectos de apps y sitios web",
+    "jobTitle": "Desarrollador de apps y sitios web",
+    "ogAlt": "Felipe Sales, desarrollador de apps y sitios web"
   },
   "nav": {
     "label": "Secciones",
@@ -31,7 +36,7 @@
     "role": "Desarrollador en Sua Música.",
     "publishes": "También publico contenido técnico y no técnico en Instagram y YouTube.",
     "write": "Escríbeme",
-    "photo": "Felipe Sales"
+    "photo": "Felipe Sales, desarrollador de apps y sitios web"
   },
   "experience": {
     "intro": "Dónde trabajé.",
@@ -94,7 +99,7 @@
     "otherBody": "También publico lo que no es técnico, para quien llega por otro tema."
   },
   "contact": {
-    "intro": "Si quieres hablar, escribe aquí.",
+    "intro": "Para una app, un sitio web, una duda o una alianza, escribe aquí.",
     "name": "Nombre",
     "email": "Correo",
     "subject": "Asunto",

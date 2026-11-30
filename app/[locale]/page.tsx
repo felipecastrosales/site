@@ -8,8 +8,10 @@ import {
   ContentBody,
   ExperienceBody,
 } from "@/components/sections";
-import { isLocale, profiles } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { isLocale, portraitPath, profiles } from "@/lib/site";
 import { pageMetadata } from "@/lib/metadata";
+import { pageGraph } from "@/lib/structured-data";
 
 const profileName: Record<(typeof profiles)[number]["id"], string> = {
   github: "GitHub",
@@ -18,8 +20,6 @@ const profileName: Record<(typeof profiles)[number]["id"], string> = {
   youtube: "YouTube",
   x: "X",
 };
-
-const portrait = "/felipe.jpg";
 
 export async function generateMetadata({
   params,
@@ -40,6 +40,7 @@ export async function generateMetadata({
     t("homeTitle"),
     t("homeDescription"),
     true,
+    t("ogAlt"),
   );
 }
 
@@ -70,6 +71,13 @@ export default async function HomePage({
   // One page: the hero, then every section in order (DESIGN.md › Home).
   return (
     <>
+      <JsonLd
+        data={pageGraph(locale, "/", {
+          name: meta("homeTitle"),
+          description: meta("homeDescription"),
+          home: meta("homeTitle"),
+        })}
+      />
       <section className="shell hero">
         <div className="hero-copy">
           <h1 className="hero-name">Felipe Sales</h1>
@@ -96,7 +104,7 @@ export default async function HomePage({
         </div>
         <figure className="portrait">
           <Image
-            src={portrait}
+            src={portraitPath}
             alt={t("photo")}
             width={1311}
             height={1311}

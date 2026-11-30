@@ -1,14 +1,19 @@
 {
   "meta": {
-    "homeTitle": "Felipe Sales",
-    "homeDescription": "Felipe Sales, fundador da Família Católica. Desenvolvedor na Sua Música e publica no Instagram e no YouTube.",
+    "homeTitle": "Felipe Sales · Desenvolvedor de apps e sites",
+    "homeDescription": "Desenvolvedor de aplicativos iOS e Android, sites e apps desktop. Fundador da Família Católica e desenvolvedor na Sua Música, app com mais de 10 milhões de usuários por mês.",
     "experienceTitle": "Experiência",
-    "experienceDescription": "Trajetória de Felipe Sales: Família Católica, Sua Música, Solução Sistemas, Rocketseat e Udemy, e programando desde 2020.",
+    "experienceDescription": "Programando desde 2020: fundador da Família Católica, desenvolvedor na Sua Música e na Solução Sistemas, instrutor na Rocketseat e auxiliar de ensino na Udemy.",
     "contentTitle": "Conteúdo",
-    "contentDescription": "Conteúdo técnico e não técnico de Felipe Sales no Instagram, no YouTube e no X.",
+    "contentDescription": "Felipe Sales publica sobre programação, desenvolvimento de apps e sites e o dia a dia de construir software no Instagram, no YouTube e no X.",
     "contactTitle": "Contato",
-    "contactDescription": "Escreva para Felipe Sales.",
-    "notFoundTitle": "Página não encontrada"
+    "contactDescription": "Quer criar um aplicativo, um site ou um app desktop, contratar um desenvolvedor ou propor uma parceria? Escreva para Felipe Sales.",
+    "notFoundTitle": "Página não encontrada",
+    "experienceSeoTitle": "Experiência em desenvolvimento de apps e sites",
+    "contentSeoTitle": "Conteúdo sobre programação, apps e sites",
+    "contactSeoTitle": "Contato para projetos de apps e sites",
+    "jobTitle": "Desenvolvedor de apps e sites",
+    "ogAlt": "Felipe Sales, desenvolvedor de apps e sites"
   },
   "nav": {
     "label": "Seções",
@@ -31,7 +36,7 @@
     "role": "Desenvolvedor na Sua Música.",
     "publishes": "Também publico conteúdo técnico e não técnico no Instagram e no YouTube.",
     "write": "Escrever para mim",
-    "photo": "Felipe Sales"
+    "photo": "Felipe Sales, desenvolvedor de apps e sites"
   },
   "experience": {
     "intro": "Onde trabalhei.",
@@ -94,7 +99,7 @@
     "otherBody": "Também publico o que não é técnico, para quem chega por outro assunto."
   },
   "contact": {
-    "intro": "Se quiser falar comigo, escreva aqui.",
+    "intro": "Para um app, um site, uma dúvida ou uma parceria, escreva aqui.",
     "name": "Nome",
     "email": "E-mail",
     "subject": "Assunto",

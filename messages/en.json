@@ -1,14 +1,19 @@
 {
   "meta": {
-    "homeTitle": "Felipe Sales",
-    "homeDescription": "Felipe Sales, founder of Família Católica. Developer at Sua Música and publishes on Instagram and YouTube.",
+    "homeTitle": "Felipe Sales · App and web developer",
+    "homeDescription": "Developer of iOS and Android apps, websites and desktop apps. Founder of Família Católica and developer at Sua Música, an app with more than 10 million monthly users.",
     "experienceTitle": "Experience",
-    "experienceDescription": "Felipe Sales' path: Família Católica, Sua Música, Solução Sistemas, Rocketseat and Udemy, and programming since 2020.",
+    "experienceDescription": "Programming since 2020: founder of Família Católica, developer at Sua Música and Solução Sistemas, instructor at Rocketseat and teaching assistant at Udemy.",
     "contentTitle": "Content",
-    "contentDescription": "Technical and non-technical work by Felipe Sales on Instagram, YouTube and X.",
+    "contentDescription": "Felipe Sales publishes about programming, building apps and websites and the day to day of making software on Instagram, YouTube and X.",
     "contactTitle": "Contact",
-    "contactDescription": "Write to Felipe Sales.",
-    "notFoundTitle": "Page not found"
+    "contactDescription": "Want to build an app, a website or a desktop app, hire a developer or propose a partnership? Write to Felipe Sales.",
+    "notFoundTitle": "Page not found",
+    "experienceSeoTitle": "Experience building apps and websites",
+    "contentSeoTitle": "Content on programming, apps and the web",
+    "contactSeoTitle": "Contact for app and website projects",
+    "jobTitle": "App and web developer",
+    "ogAlt": "Felipe Sales, app and web developer"
   },
   "nav": {
     "label": "Sections",
@@ -31,7 +36,7 @@
     "role": "Developer at Sua Música.",
     "publishes": "I also publish technical and non-technical content on Instagram and YouTube.",
     "write": "Write to me",
-    "photo": "Felipe Sales"
+    "photo": "Felipe Sales, app and web developer"
   },
   "experience": {
     "intro": "Where I've worked.",
@@ -94,7 +99,7 @@
     "otherBody": "I also publish work that is not technical, for people who arrive from somewhere else."
   },
   "contact": {
-    "intro": "If you want to talk, write here.",
+    "intro": "For an app, a website, a question or a partnership, write here.",
     "name": "Name",
     "email": "Email",
     "subject": "Subject",

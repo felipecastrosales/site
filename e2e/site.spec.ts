@@ -65,6 +65,10 @@ test("serves the main sentence in the html and describes each url", async ({
   expect(html).toContain("Sua Música");
   expect(html).toContain('rel="canonical"');
   expect(html).toMatch(/hreflang="en"/i);
+  expect(html).toContain('"@type":"Person"');
+  expect(html).toContain('"@type":"ProfilePage"');
+  expect(html).toContain("https://felipecastrosales.com/og/pt.png");
+  expect(html).toContain('name="twitter:card" content="summary_large_image"');
 
   for (const path of ["/", "/experience", "/en/content", "/es/experience", "/contact"]) {
     const response = await request.get(path);
@@ -73,7 +77,27 @@ test("serves the main sentence in the html and describes each url", async ({
     expect(body).toMatch(/<title>[^<]+<\/title>/);
     expect(body).toContain('name="description"');
     expect(body).toContain('rel="canonical"');
+    expect(body).toContain('property="og:image"');
+    expect(body).toContain('application/ld+json');
   }
+});
+
+test("sends the Portuguese prefix to the unprefixed path for good", async ({
+  request,
+}) => {
+  for (const [from, to] of [
+    ["/pt", "/"],
+    ["/pt/contact", "/contact"],
+    ["/pt/experience?x=1", "/experience?x=1"],
+  ]) {
+    const response = await request.get(from, { maxRedirects: 0 });
+    expect(response.status()).toBe(308);
+    const location = new URL(response.headers()["location"], "http://x");
+    expect(location.pathname + location.search).toBe(to);
+  }
+
+  const portal = await request.get("/ptx", { maxRedirects: 0 });
+  expect(portal.status()).not.toBe(308);
 });
 
 test("lists twelve urls in the sitemap and misses an unknown address", async ({

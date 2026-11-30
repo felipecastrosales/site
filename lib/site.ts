@@ -1,6 +1,19 @@
 import { routing, type Locale, type Pathname } from "@/i18n/routing";
 
 export const siteUrl = "https://felipecastrosales.com";
+export const siteName = "Felipe Sales";
+export const xHandle = "@lfelipecsales";
+export const portraitPath = "/felipe.jpg";
+
+// Share images, one per language, made by scripts/og-images.mjs.
+export function ogImage(locale: Locale) {
+  return {
+    url: `${siteUrl}/og/${locale}.png`,
+    width: 1200,
+    height: 630,
+    type: "image/png",
+  };
+}
 
 export const pages = [
   "/",

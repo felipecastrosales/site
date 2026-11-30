@@ -1,0 +1,21 @@
+# Felipe Sales
+
+> Felipe Sales builds iOS and Android apps, websites and desktop apps. He is the founder of Família Católica, a Catholic app for families. He works as a developer at Sua Música, an app with more than 10 million monthly users, and has been programming since 2020. Write to him about app, website or desktop projects, jobs or partnerships.
+
+The site is in Portuguese (default, no prefix), English (/en) and Spanish (/es).
+
+## Pages
+
+- [Home](https://felipecastrosales.com/en): who he is, experience, content and contact on one page
+- [Experience](https://felipecastrosales.com/en/experience): Família Católica (founder and developer, since Sep 2026), Sua Música (developer, since Aug 2022), Solução Sistemas, Rocketseat (Developer Instructor), Udemy (teaching assistant)
+- [Content](https://felipecastrosales.com/en/content): technical and non-technical posts on Instagram, YouTube and X
+- [Contact](https://felipecastrosales.com/en/contact): contact form for app, website and desktop projects, jobs and partnerships
+
+## Profiles
+
+- [GitHub](https://github.com/felipecastrosales)
+- [LinkedIn](https://linkedin.com/in/felipecastrosales)
+- [Instagram](https://instagram.com/felipecastrosales)
+- [YouTube](https://www.youtube.com/@felipecastrosales)
+- [X](https://x.com/lfelipecsales)
+- [Família Católica](https://familiacatolica.app)

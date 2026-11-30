@@ -35,6 +35,7 @@ Fatos que o texto pode usar, sem inventar cargo, métrica ou case:
 - Solução Sistemas, fev.–ago. 2022, desenvolvedor freelance, remoto: app para restaurantes e supermercados (autenticação, carrinho, pedidos).
 - Rocketseat, jun. 2021–ago. 2022, Developer Instructor · Community Experience (estágio até jan. 2022, depois efetivado), remoto.
 - Udemy, out. 2020–ago. 2022, auxiliar de ensino freelance, remoto; criou o cronograma de dois cursos com o instrutor Daniel Ciolfi.
+- Faz aplicativos iOS e Android, sites e apps desktop (informado por ele em 29 nov 2026).
 - Programador desde 2020 (na Experiência: "Sendo programador"). O código público está no GitHub. Apps de curso não viram case.
 - Links: GitHub, LinkedIn, Instagram, YouTube (`https://www.youtube.com/@felipecastrosales`). Assinatura `@felipecastrosales`.
 - Udemy só na experiência. Discord, Stack Overflow e Medium ficam de fora.

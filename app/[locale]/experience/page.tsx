@@ -1,7 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { ExperienceBody } from "@/components/sections";
+import { JsonLd } from "@/components/json-ld";
 import { pageMetadata } from "@/lib/metadata";
+import { pageGraph } from "@/lib/structured-data";
 import { isLocale } from "@/lib/site";
 
 
@@ -21,8 +23,10 @@ export async function generateMetadata({
   return pageMetadata(
     locale,
     "/experience",
-    t("experienceTitle"),
+    t("experienceSeoTitle"),
     t("experienceDescription"),
+    false,
+    t("ogAlt"),
   );
 }
 
@@ -39,9 +43,17 @@ export default async function ExperiencePage({
 
   setRequestLocale(locale);
   const meta = await getTranslations("meta");
+  const nav = await getTranslations("nav");
 
   return (
     <div className="shell page">
+      <JsonLd
+        data={pageGraph(locale, "/experience", {
+          name: meta("experienceSeoTitle"),
+          description: meta("experienceDescription"),
+          home: nav("home"),
+        })}
+      />
       <h1>{meta("experienceTitle")}</h1>
       <ExperienceBody />
     </div>
